@@ -3,16 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Index</title>
+    <title>Lleva una Patita - Adopción de Mascotas</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
       <div class="container-fluid">
-        <a class="navbar-brand" href="index.html">Inicio</a>
+        <a class="navbar-brand" href="index.html"> Lleva una Patita</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -24,34 +26,210 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">Index</a>
+              <a class="nav-link active" href="index.html">Inicio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pageone.html">uno</a>
+              <a class="nav-link" href="pageone.html">Perros</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pagetwo.html">dos</a>
+              <a class="nav-link" href="pagetwo.html">Gatos</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pagethree.html">tres</a>
+              <a class="nav-link" href="pagethree.html">Nosotros</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pagefour.html">cuatro</a>
+              <a class="nav-link" href="pagefour.html">Contacto</a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
 
-    <div class="container mt-4">
-      <h1>pagina de adopcion</h1>
-      <p>Contenido de la página principal.</p>
+    <!-- Carrusel de Videos -->
+    <div id="videoCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#videoCarousel"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#videoCarousel"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#videoCarousel"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <video autoplay muted loop>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-happy-dog-playing-in-the-garden-8278/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div
+            class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded"
+          ></div>
+        </div>
+        <div class="carousel-item">
+          <video autoplay muted loop>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-adorable-puppy-5401/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div
+            class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded"
+          ></div>
+        </div>
+        <div class="carousel-item">
+          <video autoplay muted loop>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-cute-cat-4525/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div
+            class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded"
+          ></div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#videoCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#videoCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
     </div>
 
-    <main>
-      <section></section>
-      <section></section>
+    <!-- Main Content -->
+    <main class="container my-5">
+      <!-- Cards de Perros y Gatos -->
+      <section class="row g-4 mb-5">
+        <div class="col-md-6">
+          <div class="card pet-card shadow-lg border-0">
+            <img
+              src="data:image/jpeg;base64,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"
+              class="card-img-top"
+              alt="Perros"
+            />
+            <div class="card-body text-center p-4">
+              <h3 class="card-title">Perros en Adopcion</h3>
+              <p class="card-text">
+                Descubre a todos los perritos que estan buscando un hogar.
+              </p>
+              <a href="pageone.html" class="btn btn-primary btn-lg"
+                >Ver Perros</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card pet-card shadow-lg border-0">
+            <img
+              src="data:image/jpeg;base64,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"
+              class="card-img-top"
+              alt="Gatos"
+            />
+            <div class="card-body text-center p-4">
+              <h3 class="card-title">🐱 Gatos en Adopción</h3>
+              <p class="card-text">
+                Conoce a nuestros gatitos en espera de una familia. Desde
+                pequeños traviesos hasta compañeros tranquilos.
+              </p>
+              <a href="pagetwo.html" class="btn btn-success btn-lg"
+                >Ver Gatos</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Información de la Empresa -->
+      <section class="bg-light p-5 rounded shadow-sm">
+        <h2 class="text-center mb-4">Sobre Lleva una Patita</h2>
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <p class="lead">
+              Somos una organización sin fines de lucro dedicada a rescatar,
+              rehabilitar y encontrar hogares amorosos para perros y gatos
+              abandonados.
+            </p>
+
+            <p class="fw-bold">
+              Únete a nuestra misión. Adopta, apadrina, dona o voluntariza.
+              Juntos podemos hacer la diferencia, una patita a la vez.
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="py-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5>Lleva una Patita</h5>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Enlaces</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="pageone.html" class="text-white text-decoration-none"
+                  >Perros</a
+                >
+              </li>
+              <li>
+                <a href="pagetwo.html" class="text-white text-decoration-none"
+                  >Gatos</a
+                >
+              </li>
+              <li>
+                <a href="pagethree.html" class="text-white text-decoration-none"
+                  >Nosotros</a
+                >
+              </li>
+              <li>
+                <a href="pagefour.html" class="text-white text-decoration-none"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Contacto</h5>
+            <p>
+              Email: info@llevaunapatita.com<br />
+              Teléfono: (506) 4444-4444<br />
+              Costa Rica
+            </p>
+          </div>
+        </div>
+        <hr class="bg-white" />
+        <div class="text-center">
+          <p class="mb-0">
+            2025 Lleva una Patita. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
